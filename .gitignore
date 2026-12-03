@@ -29,9 +29,12 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.log
+*.stackdump
 
-# env files (can opt-in for committing if needed)
+# env files: never commit real keys. Only the template is tracked.
 .env*
+!.env.example
 
 # vercel
 .vercel

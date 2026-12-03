@@ -1,5 +1,5 @@
 const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent";
-const GEMINI_API_KEY = process.env.NEXT_PUBLIC_GEMINI_API_KEY || "AIzaSyDBvKR1ToPtLbqnp5LHqOI5h5lq7vGj9a4"; // Replace with your API key
+const GEMINI_API_KEY = process.env.NEXT_PUBLIC_GEMINI_API_KEY || ""; // Set NEXT_PUBLIC_GEMINI_API_KEY in .env.local (see .env.example)
 
 /**
  * Parses Gemini output into structured commentary, meme, and reel caption sections.
@@ -301,5 +301,5 @@ Please answer the user's message using the live match details above if relevant.
 }
 
 export function getFirebaseStatusCheck() {
-  return GEMINI_API_KEY !== "AIzaSyDBvKR1ToPtLbqnp5LHqOI5h5lq7vGj9a4";
+  return Boolean(GEMINI_API_KEY);
 }
